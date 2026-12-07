@@ -1,0 +1,15 @@
+name: WorkFlow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: self-hosted
+    steps:
+      - name: print hello!
+        run: |
+            echo "hello first line"
+            echo "hello second line"
+      - name: bye
+        run: |
+            echo " bye bye"
+            echo " second bye bye"
+        
